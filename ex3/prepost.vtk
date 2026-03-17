@@ -1,0 +1,12 @@
+# vtk DataFile Version 3.0
+vtk output
+ASCII
+DATASET STRUCTURED_POINTS
+DIMENSIONS 2 2 1
+ORIGIN 0 0 0
+SPACING 1 1 1
+
+POINT_DATA 4
+SCALARS velocity float
+LOOKUP_TABLE rainbow
+1 1 0 0
